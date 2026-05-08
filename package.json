@@ -1,0 +1,19 @@
+{
+  "name": "ts-api-autopilot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "gen": "openapi-typescript ./schema.yml -o ./src/types/api.ts",
+    "build": "pnpm gen && tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "openapi-typescript": "^7.13.0"
+  },
+  "dependencies": {
+    "openapi-fetch": "^0.17.0"
+  }
+}
