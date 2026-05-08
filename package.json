@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "gen": "openapi-typescript ./schema.yml -o ./src/types/api.ts",
+    "gen": "openapi-typescript ./schema.yml -o ./open-api/src/types/api.ts",
     "build": "pnpm gen && tsc"
   },
   "keywords": [],
